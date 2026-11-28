@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "page_title": "Other Air Tractor Ads on the Web",
+ "updated": "2026-11-28T20:45:21+00:00",
+ "count": 3,
+ "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
+ "search_heading": "Search More Air Tractor Listings",
+ "search_intro": "View additional Air Tractor Aircraft listings at these fine sites:",
+ "search_links": [
+  {
+   "name": "Trade-A-Plane",
+   "url": "https://www.trade-a-plane.com/filtered/search?s-type=aircraft&s-keyword-search=air%20tractor&s-original-search=air%20tractor"
+  },
+  {
+   "name": "Controller",
+   "url": "https://www.controller.com/listings?keywords=air%20tractor"
+  },
+  {
+   "name": "ASO",
+   "url": "https://aso.com/search?q=Air%20Tractor"
+  }
+ ],
+ "listings": [
+  {
+   "title": "1997 Air Tractor AT-401B",
+   "url": "https://www.barnstormers.com/classified-1956636-1997-Air-Tractor-401B.html",
+   "price": "Contact for price",
+   "price_value": 0,
+   "location": "Belview, MN",
+   "date_posted": "November 17, 2026",
+   "date": "2026-11-17",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "1999 Air Tractor AT-502B",
+   "url": "https://www.barnstormers.com/classified-2026889-1999-502B-AIR-TRACTOR.html",
+   "price": "$395,000",
+   "price_value": 395000,
+   "location": "Jennings, LA",
+   "date_posted": "November 3, 2026",
+   "date": "2026-11-03",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "1988 Air Tractor AT-401",
+   "url": "https://www.barnstormers.com/classified-2075666-1988-AT-401-Air-Tractor.html",
+   "price": "$81,000",
+   "price_value": 81000,
+   "location": "Belle Fourche, SD",
+   "date_posted": "November 2, 2026",
+   "date": "2026-11-02",
+   "site": "Barnstormers.com"
+  }
+ ]
+}
