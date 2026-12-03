@@ -1,7 +1,7 @@
 {
  "version": 1,
  "page_title": "Other Air Tractor Ads on the Web",
- "updated": "2026-12-02T11:35:03+00:00",
+ "updated": "2026-12-03T15:37:27+00:00",
  "count": 4,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Air Tractor Listings",
@@ -21,6 +21,16 @@
   }
  ],
  "listings": [
+  {
+   "title": "1988 Air Tractor AT-401",
+   "url": "https://www.barnstormers.com/classified-2075666-1988-AT-401-Air-Tractor.html",
+   "price": "$81,000",
+   "price_value": 81000,
+   "location": "Belle Fourche, SD",
+   "date_posted": "December 3, 2026",
+   "date": "2026-12-03",
+   "site": "Barnstormers.com"
+  },
   {
    "title": "1996 Air Tractor AT-401B",
    "url": "https://www.barnstormers.com/classified-2034160-1996-AIR-TRACTOR-401-B.html",
@@ -49,16 +59,6 @@
    "location": "Jennings, LA",
    "date_posted": "November 3, 2026",
    "date": "2026-11-03",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "1988 Air Tractor AT-401",
-   "url": "https://www.barnstormers.com/classified-2075666-1988-AT-401-Air-Tractor.html",
-   "price": "$81,000",
-   "price_value": 81000,
-   "location": "Belle Fourche, SD",
-   "date_posted": "November 2, 2026",
-   "date": "2026-11-02",
    "site": "Barnstormers.com"
   }
  ]
